@@ -22,6 +22,3 @@ AI Automated Insights Generator transforms traditional dashboards into intellige
 - Reduce manual analysis by 40–60%
 - Improve decision-making speed by 30–40%
 - Enable proactive risk management
-
-## 👨‍💻 Author
-Your Name
